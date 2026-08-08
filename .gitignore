@@ -1,0 +1,35 @@
+# ---- Source material (kept locally, not published) ----
+# These are your originals. The website uses the processed copies in assets/
+MEdia/
+UPLOAD HERE/
+
+# ---- Working files ----
+scripts/__pycache__/
+scripts/ingest-result.json
+*.pyc
+
+# ---- OS junk ----
+.DS_Store
+._*
+Thumbs.db
+
+# ---- Source documents kept out of the public repo ----
+*.docx
+!assets/**/*.docx
+
+# ---- LibreOffice conversion leftovers ----
+*.tmp
+.~lock.*#
+assets/pdf/theses/zz-selftest.pdf
+assets/pdf/theses/autonomous-surface-vessel.pdf
+assets/img/projects/zz-selftest*.jpg
+assets/img/projects/autonomous-surface-vessel.jpg
+assets/img/projects/*-tmp-*.jpg
+assets/img/gallery/group-photo-2*.jpg
+assets/img/gallery/img-6084*.jpg
+assets/img/gallery/photo-2023-*.jpg
+assets/img/gallery/receiving-award*.jpg
+.~lock.*
+
+# 25 MB original — the -web.pdf copy (1.7 MB) is published instead
+assets/pdf/theses/myomobile-wheelchair.pdf

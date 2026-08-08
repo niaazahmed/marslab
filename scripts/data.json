@@ -1,0 +1,248 @@
+{
+  "ignore": [
+    "Autonomous Surface Vessel"
+  ],
+  "fyp": [
+    {
+      "slug": "underwater-mi-messaging",
+      "folder": "Underwater Communication using MCUs",
+      "title": "Underwater Magnetic Induction Messaging System",
+      "status": "Completed",
+      "year": "2025",
+      "icon": "signal",
+      "students": "Taha Salman, Hanzala Tahir, Hamza Rauf",
+      "desc": "A magnetic-induction messaging link for underwater use, addressing the limits of acoustic systems (slow) and optical systems (blocked by murky water). The system communicates through turbid water and across the air\u2013water boundary, supporting divers, ROVs, and UAVs sharing data.",
+      "tags": [
+        [
+          "Marine",
+          0
+        ],
+        [
+          "Magneto-Inductive",
+          0
+        ],
+        [
+          "Embedded",
+          0
+        ]
+      ]
+    },
+    {
+      "slug": "manhole-theft-detection",
+      "folder": "Batteryless Manhole Theft Detection",
+      "title": "Self-Powered Wireless Sensor for Urban Manhole Theft Detection",
+      "status": "Ongoing",
+      "year": "2026",
+      "icon": "bolt",
+      "students": "M. Ubaid Ullah, M. Sami Ul Hassan, M. Ahmad Raza",
+      "desc": "A battery-free alert system that harvests the mechanical energy released when a manhole cover is lifted. A DC motor acting as a generator powers an STM32 microcontroller and a LoRa module, which transmits an alert to an ESP32 receiver and on to the Blynk cloud for real-time municipal monitoring.",
+      "tags": [
+        [
+          "Energy Harvesting",
+          0
+        ],
+        [
+          "LoRa",
+          0
+        ],
+        [
+          "IoT",
+          0
+        ]
+      ]
+    },
+    {
+      "slug": "rov-subaquatic",
+      "folder": "Remotely Underwater Operated Vehicle",
+      "title": "Realizing the Subaquatic World Using a Remotely Operated Vehicle",
+      "status": "Completed",
+      "year": "2024",
+      "icon": "rov",
+      "students": "Muhammad Shahzad, Muhammad Wafa Haider, Moiza Eman",
+      "desc": "An ROV for underwater inspection that assesses dam-wall integrity by detecting cracks and erosion through ultrasonic pulse analysis. Image processing and trained neural networks classify submerged objects, supporting both maintenance and recovery operations.",
+      "tags": [
+        [
+          "Marine",
+          0
+        ],
+        [
+          "ROV",
+          0
+        ],
+        [
+          "AI/ML",
+          0
+        ]
+      ]
+    },
+    {
+      "slug": "swarm-drone-spraying",
+      "folder": "SWARM Drones",
+      "title": "Swarm Drone Based Spraying System",
+      "status": "Completed",
+      "year": "2024",
+      "icon": "drone",
+      "students": "Muhammad Abd Ur Rehman, Mateen Asghar, Samyee Arif",
+      "desc": "A multi-drone agricultural spraying platform that navigates uneven terrain and reaches fields inaccessible to ground machinery. Two drones were flight-tested on FAST grounds at 5 m altitude, with the second following the first on a master\u2013slave principle.",
+      "tags": [
+        [
+          "Swarm UAV",
+          1
+        ],
+        [
+          "Precision Agriculture",
+          1
+        ]
+      ]
+    },
+    {
+      "slug": "myomobile-wheelchair",
+      "folder": "EMG Controlled Chair",
+      "title": "MyoMobile \u2014 An EMG-Controlled Wheelchair for the Disabled",
+      "status": "Completed",
+      "year": "2024",
+      "icon": "wheel",
+      "students": "Neha Rizwan, Samra Shahzad, Zain Ali Malik",
+      "cosup": "Dr. Arshad Hassan Khan",
+      "desc": "An assistive wheelchair driven by surface electromyography (sEMG), letting users with limited upper- and lower-limb function navigate independently. The prototype adds joystick control, fall detection, and battery-level indication for safety.",
+      "tags": [
+        [
+          "Assistive Tech",
+          0
+        ],
+        [
+          "Embedded",
+          0
+        ],
+        [
+          "Biosignals",
+          0
+        ]
+      ]
+    },
+    {
+      "slug": "obd-sentinel",
+      "folder": "IoT Based OBD System",
+      "title": "OBD Sentinel \u2014 IoT-Based Automobile OBD Monitoring System",
+      "status": "Completed",
+      "year": "2024",
+      "icon": "car",
+      "students": "Hassan Khan, Rana Qasim Ali, Muhammad Fahad Waqar",
+      "desc": "A low-cost IoT platform that reads vehicle data through the OBD port and streams it to the cloud for remote monitoring. The companion mobile app tracks speed, RPM, fuel level, and GPS position, with over-speeding and low-fuel alerts plus offline local logging.",
+      "tags": [
+        [
+          "IoT",
+          0
+        ],
+        [
+          "Embedded",
+          0
+        ],
+        [
+          "Automotive",
+          0
+        ]
+      ]
+    },
+    {
+      "slug": "sawaritech",
+      "folder": "Sawari Tech",
+      "title": "SawariTech \u2014 IoT-Based Bike Management and Tracking System",
+      "status": "Completed",
+      "year": "2024",
+      "icon": "bike",
+      "students": "Fatima Noor Gillani, Iqra Sibtain",
+      "desc": "A shared-bicycle management system built to promote sustainable urban mobility. GPS and GSM modules with a mobile app provide real-time tracking, secure authentication, smart-lock control, collision detection, and proximity sensing.",
+      "tags": [
+        [
+          "IoT",
+          0
+        ],
+        [
+          "Urban Mobility",
+          0
+        ]
+      ]
+    },
+    {
+      "slug": "baionics-eeg",
+      "folder": "AI Enhanced EEG Interfacing",
+      "title": "BAIONICS \u2014 AI-Enhanced EEG-Based Brain\u2013Computer Interfacing",
+      "status": "Completed",
+      "year": "2024",
+      "icon": "brain",
+      "students": "Adil Mubashir Chaudhry, Muhammad Naqi Raza, Usama Sadiq",
+      "desc": "A low-cost, open-source EEG headset for brain\u2013computer interfacing, aimed at the 35\u201340 million people worldwide needing prosthetic or orthotic services. AI-based signal classification improves accuracy while keeping the hardware affordable for developing countries.",
+      "tags": [
+        [
+          "AI/ML",
+          0
+        ],
+        [
+          "Biosignals",
+          0
+        ],
+        [
+          "Healthcare",
+          0
+        ]
+      ]
+    }
+  ],
+  "theses": [
+    {
+      "slug": "cvd-murmur-grading",
+      "folder": "Risk Analysis of Cardiovascular diesease",
+      "title": "Risk Analysis of Cardiovascular Disease through Murmur Grading",
+      "status": "Completed",
+      "year": "2025",
+      "degree": "MS",
+      "icon": "heart",
+      "students": "Ehsan Ul Haq Rehan",
+      "desc": "Automated phonocardiogram analysis for early cardiovascular risk assessment, grading heart murmurs by intensity (none, soft, loud) to stratify severity. MobileNetV2 models with CBAM and Squeeze-and-Excitation blocks are trained on log-mel spectrograms from the PhysioNet/CirCor pediatric dataset, with Grad-CAM, SHAP, and LIME used to make predictions interpretable.",
+      "tags": [
+        [
+          "AI/ML",
+          0
+        ],
+        [
+          "Healthcare",
+          0
+        ],
+        [
+          "Signal Processing",
+          0
+        ]
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "slug": "bestway-motor-health",
+      "folder": "Bestway Cement - Motor Health Monitoring",
+      "title": "Smart Monitoring of Industrial Motor Health in Cement Manufacturing",
+      "partner": "Bestway Cement Factory",
+      "status": "Ongoing",
+      "year": "2025-2026",
+      "icon": "gauge",
+      "researchers": "Engr. Sajjal Mudassar",
+      "past_researchers": "Engr. Muhammad Ramzan",
+      "confidential": true,
+      "desc": "Cement mill efficiency directly drives profitability, yet operations still rely on human operators taking manual readings roughly every hour and adjusting mill parameters by hand \u2014 a slow loop that invites human error, delayed response, and suboptimal performance. This project develops a low-cost IoT system that continuously monitors motor health in real time using vibration sensing, replacing periodic manual sampling with automated, continuous measurement. Keeping machines at peak efficiency improves both energy consumption and product quality, and frees operators for work that needs judgement rather than routine data collection.",
+      "tags": [
+        [
+          "Industry",
+          0
+        ],
+        [
+          "IoT",
+          0
+        ],
+        [
+          "Predictive Maintenance",
+          0
+        ]
+      ]
+    }
+  ]
+}

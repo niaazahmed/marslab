@@ -1,0 +1,114 @@
+PUBLISHING THE MARS LAB WEBSITE ON GITHUB PAGES
+===============================================
+
+You only do steps 1-3 once. After that, publishing an update is step 4.
+
+
+WHAT YOU NEED
+-------------
+  · A GitHub account (you have: niazahmed)
+  · Git installed. Check by opening Terminal and typing:   git --version
+    If it's missing, macOS will offer to install it, or get it from
+    https://desktop.github.com (GitHub Desktop, which avoids the command line)
+
+
+-----------------------------------------------------------------
+STEP 1 — CREATE THE REPOSITORY ON GITHUB
+-----------------------------------------------------------------
+
+  1. Go to  https://github.com/new
+  2. Repository name:   marslab
+  3. Set it to PUBLIC   (required for free GitHub Pages)
+  4. Do NOT tick "Add a README" — leave all the tick boxes empty
+  5. Click "Create repository"
+
+  Your site will end up at:   https://niazahmed.github.io/marslab
+
+  (If you'd rather it be at  https://niazahmed.github.io  with nothing
+   after it, name the repository  niazahmed.github.io  instead. That name
+   is reserved for one site only, so use it for whichever you consider
+   your main page.)
+
+
+-----------------------------------------------------------------
+STEP 2 — UPLOAD THE FILES
+-----------------------------------------------------------------
+
+Open Terminal and paste these lines one at a time.
+The first line moves into your website folder — keep the quotes.
+
+    cd "/Users/Niaz/My Computer/ALL in ONE/MARS Lab/WebPage"
+
+    git init
+    git add .
+    git commit -m "MARS Lab website"
+    git branch -M main
+    git remote add origin https://github.com/niazahmed/marslab.git
+    git push -u origin main
+
+  GitHub will ask you to sign in. If it asks for a PASSWORD, it actually
+  wants a Personal Access Token, not your account password:
+      github.com -> your photo -> Settings -> Developer settings
+      -> Personal access tokens -> Tokens (classic) -> Generate new token
+      Tick the "repo" box, generate it, and paste the token as the password.
+
+
+-----------------------------------------------------------------
+STEP 3 — TURN ON GITHUB PAGES
+-----------------------------------------------------------------
+
+  1. Go to your repository on github.com
+  2. Click "Settings" (top right of the repo, not your account settings)
+  3. Click "Pages" in the left sidebar
+  4. Under "Build and deployment":
+        Source: Deploy from a branch
+        Branch: main        Folder: / (root)
+  5. Click Save
+
+  Wait 1-2 minutes, then refresh. GitHub shows the live address at the top.
+
+
+-----------------------------------------------------------------
+STEP 4 — PUBLISHING CHANGES LATER
+-----------------------------------------------------------------
+
+Whenever you've added projects, photos or talks:
+
+    cd "/Users/Niaz/My Computer/ALL in ONE/MARS Lab/WebPage"
+    python3 scripts/update_site.py
+
+    git add .
+    git commit -m "Update site"
+    git push
+
+  The site refreshes about a minute after the push.
+
+
+-----------------------------------------------------------------
+WHAT DOES AND DOESN'T GET PUBLISHED
+-----------------------------------------------------------------
+
+PUBLISHED (about 45 MB):
+    the web pages, stylesheet, images, the intro video,
+    and the thesis/FYP PDFs that the site links to
+
+NOT PUBLISHED (stays on your computer only):
+    MEdia/            your original 187 MB interview video
+    UPLOAD HERE/      your original reports, photos and info files
+
+  This is deliberate. GitHub refuses any single file over 100 MB, and the
+  originals aren't needed — the website uses the processed copies in assets/.
+  Keep a backup of those two folders yourself; they are your masters.
+
+  If you ever want the source material backed up on GitHub too, make a
+  SECOND, PRIVATE repository for it rather than adding it to this one.
+
+
+-----------------------------------------------------------------
+A CUSTOM DOMAIN (OPTIONAL, LATER)
+-----------------------------------------------------------------
+
+  Buy a domain (about $10-15/year), then in Settings -> Pages enter it
+  under "Custom domain" and add the DNS records GitHub shows you.
+  HTTPS is included free. Something like marslab.pk would look good on
+  a paper or a business card.

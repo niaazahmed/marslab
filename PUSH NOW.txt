@@ -1,0 +1,90 @@
+PUBLISH THE SITE — COPY AND PASTE THESE
+=======================================
+
+The repository is already created and waiting, empty:
+    https://github.com/niaazahmed/marslab
+
+Open Terminal (press Cmd+Space, type Terminal, press Enter) and paste
+the block below. You can paste all of it at once.
+
+
+------------------------------------------------------------------
+STEP 1 — PASTE THIS
+------------------------------------------------------------------
+
+cd "/Users/Niaz/My Computer/ALL in ONE/MARS Lab/WebPage"
+rm -rf .git
+git init
+git add .
+git commit -m "MARS Lab website"
+git branch -M main
+git remote add origin https://github.com/niaazahmed/marslab.git
+git push -u origin main
+
+
+  The "rm -rf .git" line is important — it clears a broken git folder
+  left behind during setup. It does NOT touch your website files.
+
+
+------------------------------------------------------------------
+WHEN IT ASKS YOU TO SIGN IN
+------------------------------------------------------------------
+
+Git will ask for a username and password.
+
+    Username:   niaazahmed
+    Password:   NOT your GitHub password — it needs a token
+
+To get the token:
+    1. Go to  https://github.com/settings/tokens
+    2. Click "Generate new token" -> "Generate new token (classic)"
+    3. Note: type anything, e.g. "website"
+    4. Expiration: 90 days (or No expiration)
+    5. Tick the box marked  repo
+    6. Scroll down, click "Generate token"
+    7. Copy the token that appears (starts with ghp_)
+    8. Paste it as the password in Terminal
+
+  Terminal will not show anything as you paste the password. That is
+  normal — just paste and press Enter.
+
+  Save the token somewhere; you will need it for future pushes.
+
+  Easier alternative: install GitHub Desktop from desktop.github.com,
+  sign in once, and it handles all of this with buttons instead.
+
+
+------------------------------------------------------------------
+STEP 2 — TELL CLAUDE
+------------------------------------------------------------------
+
+Once the push finishes, say "pushed" in the chat and Claude will turn
+on GitHub Pages for you and check the site is live.
+
+Or do it yourself:
+    Repository -> Settings -> Pages
+    Source: Deploy from a branch
+    Branch: main       Folder: / (root)
+    Save, wait 1-2 minutes
+
+
+Your site will be at:
+    https://niaazahmed.github.io/marslab
+
+
+------------------------------------------------------------------
+IF SOMETHING GOES WRONG
+------------------------------------------------------------------
+
+"failed to push some refs"
+    Run:  git push -u origin main --force
+
+"remote origin already exists"
+    Run:  git remote set-url origin https://github.com/niaazahmed/marslab.git
+    then: git push -u origin main
+
+"file too large"
+    Something over 100 MB slipped in. Run this and tell Claude:
+        find . -size +90M -not -path "./.git/*"
+
+Upload takes a couple of minutes — about 45 MB is being sent.
