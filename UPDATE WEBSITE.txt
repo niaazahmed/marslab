@@ -1,0 +1,193 @@
+════════════════════════════════════════════════════════════════════
+  UPDATING THE MARS LAB WEBSITE
+  Live at:  https://niaazahmed.github.io/marslab/
+════════════════════════════════════════════════════════════════════
+
+Three stages:  PULL  →  ADD YOUR FILES  →  PUBLISH
+
+Open Terminal:  press Cmd + Space, type Terminal, press Enter.
+Then copy each line below, paste it, press Enter, wait for it to finish.
+
+
+────────────────────────────────────────────────────────────────────
+  STAGE 1 — GO TO THE FOLDER AND PULL THE LATEST
+────────────────────────────────────────────────────────────────────
+
+Copy and paste these two lines (one at a time):
+
+cd "/Users/Niaz/My Computer/ALL in ONE/MARS Lab/WebPage"
+
+git pull
+
+  What "git pull" does: fetches anything changed on GitHub since your
+  last push. If you only ever edit on this Mac, it will say
+  "Already up to date." That is fine and expected — run it anyway,
+  it costs nothing and prevents conflicts later.
+
+
+────────────────────────────────────────────────────────────────────
+  STAGE 2 — PUT YOUR NEW FILES IN
+────────────────────────────────────────────────────────────────────
+
+Now use Finder. Everything goes inside the "UPLOAD HERE" folder.
+Nothing needs renaming or resizing — the script handles that.
+
+
+  ▸ A NEW FYP PROJECT
+      1. Open        UPLOAD HERE/1 - FYP Projects/
+      2. Duplicate   "_TEMPLATE (copy me)"      (Cmd+D)
+      3. Rename the copy to the project name
+      4. Put the report in     report/     (PDF, Word or PowerPoint)
+      5. Put photos in         photos/     (photos, videos or a poster PDF)
+      6. Optionally fill in    info.txt
+
+      Leave info.txt blank if you like — the script reads the report
+      and works out the title, student names, year and description.
+
+
+  ▸ A NEW MS OR PhD THESIS
+      Same as above, but in   UPLOAD HERE/2 - MS and PhD Theses/
+
+
+  ▸ A NEW INDUSTRY PROJECT
+      Same as above, but in   UPLOAD HERE/6 - Industry Projects/
+      Fill in the partner name and researchers in info.txt.
+      If it is confidential, leave report/ empty and write
+      "Confidential? Yes" — no report will be published.
+
+
+  ▸ GALLERY PHOTOS
+      Drop them into   UPLOAD HERE/5 - Gallery Photos/
+
+      Name the file what you want the caption to say, e.g.
+          IBCast 2024.jpg      →  caption "IBCast 2024"
+          Pool Testing.jpg     →  caption "Pool Testing"
+          IMG_4821.jpg         →  no caption (that is fine too)
+
+      A year in the filename is picked up automatically.
+      JPG, PNG and HEIC all work.
+
+
+  ▸ A NEW TALK OR KEYNOTE
+      Open   UPLOAD HERE/8 - Talks and Keynotes/talks.txt
+      Add one line at the bottom, in this order:
+
+          Year | Event | Location | Role | Title (optional)
+
+      Example:
+          2026 | IEEE OCEANS | Singapore | Keynote Speaker | Underwater MI Networks
+
+
+  ▸ A COURSE OUTLINE
+      Open   UPLOAD HERE/7 - Teaching/<course name>/
+      Drop the outline PDF or Word file straight in.
+
+
+  ▸ PEOPLE PHOTOS
+      Drop into   UPLOAD HERE/4 - People Photos/
+      Name each file after the person, e.g.   ali-raza.jpg
+
+
+────────────────────────────────────────────────────────────────────
+  STAGE 3 — BUILD AND PUBLISH
+────────────────────────────────────────────────────────────────────
+
+Back in Terminal, paste these four lines one at a time:
+
+cd "/Users/Niaz/My Computer/ALL in ONE/MARS Lab/WebPage"
+
+python3 scripts/update_site.py
+
+git add .
+
+git commit -m "Update website"
+
+git push
+
+
+  Line 2 rebuilds the site: reads new reports, converts Word and
+  PowerPoint to PDF, resizes photos, regenerates the pages and
+  recalculates every count on the site.
+
+  It prints a summary. Read it. Every project should show
+  "img=y pdf=y". If something shows "-", that file is missing or
+  unreadable — check the folder.
+
+  Lines 3-5 send it to GitHub.
+
+  Your site updates about ONE MINUTE after the push. Refresh the page.
+
+
+════════════════════════════════════════════════════════════════════
+  PREFER NOT TO USE TERMINAL?
+════════════════════════════════════════════════════════════════════
+
+Double-click   publish.command   in this folder.
+
+It does Stage 1 and Stage 3 for you in one go — pull, rebuild,
+commit, push. You still add your files in Finder first.
+
+First time only: macOS may block it. Right-click the file, choose
+Open, then click Open in the dialog. After that a double-click works.
+
+
+════════════════════════════════════════════════════════════════════
+  IF SOMETHING GOES WRONG
+════════════════════════════════════════════════════════════════════
+
+"nothing to commit, working tree clean"
+    No changes were detected. Either you did not add files, or you
+    put them somewhere the site does not read. Check they are inside
+    UPLOAD HERE.
+
+"Authentication failed"  /  it asks for a password
+    It wants your Personal Access Token, not your GitHub password.
+    Generate one at  https://github.com/settings/tokens
+    (Generate new token → classic → tick "repo" → Generate)
+    Paste it as the password. Terminal shows nothing while pasting —
+    that is normal.
+
+"Updates were rejected"  /  "failed to push some refs"
+    Someone or something changed the repository on GitHub. Run:
+        git pull --rebase
+    then push again.
+
+"file is too large" / "exceeds GitHub's file size limit"
+    Something over 100 MB got in. Find it with:
+        find assets -size +90M
+    Then tell Claude and it will compress it.
+
+"command not found: python3"
+    Install it from  https://www.python.org/downloads/
+    or run:   xcode-select --install
+
+The site did not change after pushing
+    Wait two minutes and hard-refresh: Cmd + Shift + R.
+    Check the build at:
+    https://github.com/niaazahmed/marslab/actions
+
+
+════════════════════════════════════════════════════════════════════
+  WHAT NEVER GETS PUBLISHED
+════════════════════════════════════════════════════════════════════
+
+Your originals stay on this Mac and are never uploaded:
+
+    MEdia/            the full 187 MB interview video
+    UPLOAD HERE/      original reports, photos and info files
+
+The website uses the processed copies in assets/ instead.
+Keep your own backup of those two folders — they are your masters.
+
+
+════════════════════════════════════════════════════════════════════
+  QUICK REFERENCE — the whole thing, once you know it
+════════════════════════════════════════════════════════════════════
+
+    cd "/Users/Niaz/My Computer/ALL in ONE/MARS Lab/WebPage"
+    git pull
+    (add your files in Finder)
+    python3 scripts/update_site.py
+    git add .
+    git commit -m "Update website"
+    git push
